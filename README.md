@@ -39,7 +39,7 @@
 <code><img title="Maven" height="25" src="images/apachemaven.svg"></code>
 <code><img title="Postman" height="25" src="images/postman.svg"></code>
 <code><img title="Apache Tomcat" height="25" src="images/apache_tomcat.svg"></code>
-<code><img title="MySQL Workbench" height="25" src="images/mysql_workbench.svg"></code>
+<code><img title="MySQL Workbench" height="25" src="images/mysqlworkbench.svg"></code>
 <code><img title="pgAdmin" height="25" src="images/pgadmin.svg"></code>
 
 <h2 align="center">🔗 Connect With Me 🔗</h2>
