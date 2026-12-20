@@ -28,9 +28,13 @@
 #### Database
 
 <code><img title="MySQL" height="25" src="images/MySQL.svg"></code>
-<code><img title="PostgreSQL" height="25" src="images/PostgreSQL"></code>
+<code><img title="PostgreSQL" height="25" src="images/PostgreSQL.svg"></code>
 
 #### Tools & Platforms:
+
+<code><img title="Git" height="25" src="images/Git.svg"></code>
+<code><img title="GitHub" height="25" src="images/GitHub.svg"></code>
+
 
 
 <h2 align="center">🔗 Connect With Me 🔗</h2>
