@@ -33,7 +33,7 @@
 #### Tools & Platforms:
 
 <code><img title="Git" height="25" src="images/git.svg"></code>
-<code><img title="GitHub" height="25" src="images/gitHub.svg"></code>
+<code><img title="GitHub" height="25" src="images/github.svg"></code>
 <code><img title="Eclipse" height="25" src="images/eclipse.svg"></code>
 <code><img title="IntelliJ IDEA" height="25" src="images/IntelliJ_IDEA.svg"></code>
 <code><img title="Maven" height="25" src="images/Maven.svg"></code>
