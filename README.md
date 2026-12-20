@@ -34,8 +34,13 @@
 
 <code><img title="Git" height="25" src="images/Git.svg"></code>
 <code><img title="GitHub" height="25" src="images/GitHub.svg"></code>
-
-
+<code><img title="Eclipse" height="25" src="images/Eclipse.svg"></code>
+<code><img title="IntelliJ IDEA" height="25" src="images/IntelliJ_IDEA.svg"></code>
+<code><img title="Maven" height="25" src="images/Maven.svg"></code>
+<code><img title="Postman" height="25" src="images/Postman.svg"></code>
+<code><img title="Apache Tomcat" height="25" src="images/Apache_Tomcat.svg"></code>
+<code><img title="MySQL Workbench" height="25" src="images/MySQL_Workbench.svg"></code>
+<code><img title="pgAdmin" height="25" src="images/pgAdmin.svg"></code>
 
 <h2 align="center">🔗 Connect With Me 🔗</h2>
 
