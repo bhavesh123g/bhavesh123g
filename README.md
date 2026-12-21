@@ -28,7 +28,7 @@
 #### Database
 
 <code><img title="MySQL" height="25" src="images/mysql.png"></code>
-<code><img title="PostgreSQL" height="25" src="images/PostgreSQL.svg"></code>
+<code><img title="PostgreSQL" height="25" src="images/postgresql.svg"></code>
 
 #### Tools & Platforms:
 
@@ -40,7 +40,7 @@
 <code><img title="Postman" height="25" src="images/postman.svg"></code>
 <code><img title="Apache Tomcat" height="25" src="images/apache_tomcat.svg"></code>
 <code><img title="MySQL Workbench" height="25" src="images/mysqlworkbench.svg"></code>
-<code><img title="pgAdmin" height="25" src="images/pgadmin.svg"></code>
+<code><img title="pgAdmin" height="25" src="images/pgadmin.png"></code>
 
 <h2 align="center">🔗 Connect With Me 🔗</h2>
 
