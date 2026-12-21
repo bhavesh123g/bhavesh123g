@@ -19,7 +19,7 @@
      
 #### Backend Technologies  
 
-<code><img title="springframework" height="25" src="springframework.svg"></code>
+<code><img title="springframework" height="25" src="images/springframework.svg"></code>
 <code><img title="Javascript" height="25" src="images/js.svg"></code>
 
 
