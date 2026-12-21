@@ -27,6 +27,9 @@
 
 #### Database
 
+<code><img title="springframework" height="25" src="springframework.svg"></code>
+<code><img title="Javascript" height="25" src="images/js.svg"></code>
+
 <code><img title="MySQL" height="25" src="images/mysql.png"></code>
 <code><img title="PostgreSQL" height="25" src="images/postgresql.svg"></code>
 
