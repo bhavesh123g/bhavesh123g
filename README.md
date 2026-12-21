@@ -27,7 +27,7 @@
 
 #### Database
 
-<code><img title="MySQL" height="25" src="images/mysql.svg"></code>
+<code><img title="MySQL" height="25" src="images/mysql.png"></code>
 <code><img title="PostgreSQL" height="25" src="images/PostgreSQL.svg"></code>
 
 #### Tools & Platforms:
