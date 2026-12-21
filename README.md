@@ -49,6 +49,8 @@
 <code><img title="MySQL Workbench" height="25" src="images/mysqlworkbench.svg"></code>
 <code><img title="pgAdmin" height="25" src="images/pgadmin.png"></code>
 
+<br> 
+
 <h2 align="center">🔗 Connect With Me 🔗</h2>
 
 #### <code> <a href="https://www.linkedin.com/in/bhavesh-gondhali/" title="LinkedIn Profile"><img width="25" src="images/linkedin.svg"> LinkedIn</a></code><br>
