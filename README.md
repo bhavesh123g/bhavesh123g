@@ -1,10 +1,8 @@
-<h1 align="center">
+<div align="center">
   <a href="https://git.io/typing-svg">
     <img height="70" src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;I'm+Bhavesh+Gondhali;Nice+to+meet+you!&center=true&size=28">
   </a>
-</h1>
-
-<br>
+</div>
 <p align="center">
   📕 I'm a Software Engineer & Java Full Stack Developer from India
   <br>
