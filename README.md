@@ -22,8 +22,8 @@
 <code><img title="Spring Framework" height="25" src="images/springframework.svg"></code>
 <code><img title="Spring Boot" height="25" src="images/springboot.png"></code>
 <code><img title="Spring Security" height="25" src="images/springsecurity.png"></code>
-
-
+<code><img title="Spring Data JPA" height="25" src="images/springdatajpa.png"></code>
+<code><img title="Hibernate" height="25" src="images/hibernate.png"></code>
 
 #### Frontend Technologies
 
