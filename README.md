@@ -15,7 +15,7 @@
 #### Languages
 
 <code><img title="Java" height="25" src="images/java.png"></code>
-<code><img title="SQL" height="25" src="images/SQL.svg"></code>
+<code><img title="SQL" height="25" src="images/sql.svg"></code>
      
 #### Backend Technologies  
 
