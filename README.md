@@ -51,6 +51,6 @@
 
 <h2 align="center">🔗 Connect With Me 🔗</h2>
 
-<code> <a href="https://www.linkedin.com/in/bhavesh-gondhali/" title="LinkedIn Profile"><img width="25" src="images/linkedin.svg"> LinkedIn</a></code><br>
-<code> <a href="mailto:bhaveshgondhali.dev@gmail.com" title="Contact Gmail ID"><img width="25" src="images/gmail.svg"> bhaveshgondhali.dev@gmail.com</a></code>
+#### <code> <a href="https://www.linkedin.com/in/bhavesh-gondhali/" title="LinkedIn Profile"><img width="25" src="images/linkedin.svg"> LinkedIn</a></code><br>
+#### <code> <a href="mailto:bhaveshgondhali.dev@gmail.com" title="Contact Gmail ID"><img width="25" src="images/gmail.svg"> bhaveshgondhali.dev@gmail.com</a></code>
 
