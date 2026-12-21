@@ -7,9 +7,17 @@
 
 
 <h3 align="center">Hey! 👋 I'm Bhavesh Gondhali😄 </h3>
-<h4 align="center">Software Developer</h4>
-<br>
 
+<br>
+<p align="center">
+  📕 I'm a Software Engineer & Java Full Stack Developer from India
+  <br>
+  🎓 Bachelor's degree in Computer Engineering from University of Mumbai
+  <br>
+  💻 Code. Learn. Build. Repeat.
+</p>
+
+<br>
 <h2 align="center">🔥 Technical Skills 🔥</h2>
 
 #### Languages
@@ -50,7 +58,19 @@
 <code><img title="pgAdmin" height="25" src="images/pgadmin.png"></code>
 
 <br> 
+<h2 align="center">⚡ Featured Projects ⚡</h2>
 
+### EmployeeCore – Employee Management REST API
+
+**Tech Stack:** Java 17, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, PostgreSQL, Maven, Postman
+
+- Developed a RESTful Employee Management System using Spring Boot to manage employee records and departments through HTTP-based APIs.
+- Implemented CRUD operations, employee-department relationships, search and filtering, pagination, sorting, DTOs, request validation, and global exception handling to ensure reliable and structured API responses.
+- Integrated PostgreSQL for persistent data storage and tested REST API endpoints using Postman, following a layered architecture (Controller, Service, and Repository) for maintainable backend development.
+
+
+
+<br>
 <h2 align="center">🔗 Connect With Me 🔗</h2>
 
 #### <code> <a href="https://www.linkedin.com/in/bhavesh-gondhali/" title="LinkedIn Profile"><img width="25" src="images/linkedin.svg"> LinkedIn</a></code><br>
