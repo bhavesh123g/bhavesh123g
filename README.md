@@ -35,10 +35,10 @@
 <code><img title="Git" height="25" src="images/git.svg"></code>
 <code><img title="GitHub" height="25" src="images/github.svg"></code>
 <code><img title="Eclipse" height="25" src="images/eclipse.svg"></code>
-<code><img title="IntelliJ IDEA" height="25" src="images/intelliJ_idea.svg"></code>
+<code><img title="IntelliJ IDEA" height="25" src="images/intellijidea.svg"></code>
 <code><img title="Maven" height="25" src="images/apachemaven.svg"></code>
 <code><img title="Postman" height="25" src="images/postman.svg"></code>
-<code><img title="Apache Tomcat" height="25" src="images/apache_tomcat.svg"></code>
+<code><img title="Apache Tomcat" height="25" src="images/apachetomcat.svg"></code>
 <code><img title="MySQL Workbench" height="25" src="images/mysqlworkbench.svg"></code>
 <code><img title="pgAdmin" height="25" src="images/pgadmin.png"></code>
 
