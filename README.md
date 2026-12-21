@@ -6,7 +6,7 @@
 
 
 
-<h3 align="center">Hey! 👋 I'm Bhavesh 😄 </h3>
+<h3 align="center">Hey! 👋 I'm Bhavesh Gondhali😄 </h3>
 <h4 align="center">Software Developer</h4>
 <br>
 
