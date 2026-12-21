@@ -58,6 +58,8 @@
 
 ### EmployeeCore – Employee Management REST API
 
+<sub>🚧 Currently in Development</sub>
+
 **Tech Stack:** Java 17, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, PostgreSQL, Maven, Postman
 
 - Developed a RESTful Employee Management System using Spring Boot to manage employee records and departments through HTTP-based APIs.
